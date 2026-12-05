@@ -1,0 +1,11 @@
+// Aqui você descreve as tabelas do banco (os "models").
+// Esta parte você vai escrever na mão: User, Link e Click.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}

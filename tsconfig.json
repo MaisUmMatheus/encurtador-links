@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    // Versão do JavaScript gerado e sistema de módulos (ESM moderno do Node)
+    "target": "ES2023",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+
+    // Onde está o código TypeScript e para onde vai o JavaScript compilado
+    "rootDir": "src",
+    "outDir": "dist",
+
+    // Tipos do Node (process, Buffer, etc.)
+    "types": ["node"],
+
+    // Checagens rígidas: pegam erros antes de rodar
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "sourceMap": true
+  },
+  "include": ["src"]
+}
